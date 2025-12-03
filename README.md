@@ -1,0 +1,1 @@
+# Stock Market Data Pipeline\nRun using docker compose up
